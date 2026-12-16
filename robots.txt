@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://oscaryasisjrreal-estate.pages.dev/sitemap.xml
