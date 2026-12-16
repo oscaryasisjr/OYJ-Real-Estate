@@ -1,0 +1,136 @@
+/* =====================================
+   OYJ REAL ESTATE - GLOBAL STYLES
+===================================== */
+
+/* FONTS */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap');
+
+@import "variables.css";
+@import "components/base.css";
+@import "components/header.css";
+@import "components/hero.css";
+@import "components/categories.css";
+@import "components/properties.css";
+@import "components/about.css";
+@import "components/why-us.css";
+@import "components/cta.css";
+@import "components/footer.css";
+
+/* =====================================
+   RESPONSIVE STYLES
+===================================== */
+
+/* TABLET */
+@media (max-width: 992px) {
+    .nav-links { gap: 18px; }
+    .hero { min-height: 700px; }
+    .about-grid { gap: 40px; }
+    .about-image { height: 400px; }
+    .category-card { padding: 30px; }
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+    .section-padding { padding: 75px 0; }
+    .header { padding: 12px 0; }
+    .navbar { min-height: 65px; padding: 8px 15px; }
+    .logo-icon { width: 42px; height: 42px; font-size: 16px; }
+    .logo-text strong { font-size: 13px; }
+    .logo-text small { font-size: 8px; }
+
+    .navbar-toggle {
+        display: block;
+        z-index: 1001;
+    }
+
+    .nav-links {
+        position: absolute;
+        top: calc(100% + 10px);
+        left: 0;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        padding: 12px 20px;
+        background: #FFFFFF;
+        border-radius: 10px;
+        box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+        opacity: 0;
+        visibility: hidden;
+        transform: translateY(-10px);
+        transition: 0.3s;
+    }
+
+    .nav-links.show {
+        opacity: 1;
+        visibility: visible;
+        transform: translateY(0);
+    }
+
+    .nav-links li a { display: block; padding: 14px 8px; }
+    .nav-links .nav-contact { margin-top: 5px; text-align: center; }
+
+    .hero {
+        min-height: 750px;
+        height: 100svh;
+        max-height: 850px;
+    }
+
+    .hero-bg { object-position: 62% center; }
+
+    .hero-overlay {
+        background: linear-gradient(
+            90deg,
+            rgba(7, 23, 40, 0.88),
+            rgba(7, 23, 40, 0.52)
+        );
+    }
+
+    .hero-content { padding-top: 100px; }
+    .hero h1 { font-size: clamp(37px, 8vw, 55px); letter-spacing: -1.5px; }
+    .hero-content > p { font-size: 13px; max-width: 440px; }
+    .hero-bottom { margin-top: 45px; }
+
+    .category-grid,
+    .property-grid,
+    .about-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .category-card { min-height: 310px; }
+    .property-image { height: 250px; }
+    .about-grid { gap: 45px; }
+    .about-image { height: 380px; box-shadow: 9px 9px 0 #E9CC91; }
+    .benefits-grid { grid-template-columns: 1fr; gap: 15px; }
+    .benefit-card { padding: 28px; }
+    .footer-grid { grid-template-columns: 1fr 1fr; gap: 35px; }
+    .footer-brand { grid-column: 1 / -1; }
+    .cta { padding: 80px 0; }
+}
+
+/* SMALL MOBILE */
+@media (max-width: 480px) {
+    .container { width: 90%; }
+    .hero { min-height: 720px; }
+    .hero-bg { object-position: 65% center; }
+    .hero h1 { font-size: 36px; }
+    .hero-label { font-size: 9px; letter-spacing: 1.5px; }
+
+    .hero-actions {
+        flex-direction: column;
+        align-items: stretch;
+        max-width: 260px;
+    }
+
+    .btn { min-height: 48px; padding: 13px 18px; }
+    .category-card { min-height: 280px; padding: 25px; }
+    .category-content h3 { font-size: 29px; }
+    .property-image { height: 220px; }
+    .property-info { padding: 20px; }
+    .property-features { gap: 15px; }
+    .about-image { height: 300px; }
+    .footer-grid { grid-template-columns: 1fr; }
+    .footer-brand { grid-column: auto; }
+    .footer-bottom p { line-height: 1.8; }
+}

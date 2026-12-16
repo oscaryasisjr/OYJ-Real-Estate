@@ -1,0 +1,266 @@
+
+/* =====================================
+   CATEGORIES SECTION
+===================================== */
+
+.categories {
+    background: #FFFFFF;
+}
+
+/* =====================================
+   CATEGORY GRID
+===================================== */
+
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px;
+}
+
+/* =====================================
+   CATEGORY CARD
+===================================== */
+
+.category-card {
+    min-width: 0;
+    min-height: 430px;
+
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+
+    overflow: hidden;
+
+    background-color: var(--primary-color);
+
+    border-radius: 5px;
+
+    isolation: isolate;
+
+    transition: transform 0.4s ease;
+}
+
+/* =====================================
+   CATEGORY IMAGE
+===================================== */
+
+.category-image {
+    position: absolute;
+    inset: 0;
+
+    z-index: -2;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center;
+
+    transition: transform 0.6s ease;
+}
+
+/* =====================================
+   CATEGORY OVERLAY
+===================================== */
+
+.category-overlay {
+    position: absolute;
+    inset: 0;
+
+    z-index: -1;
+
+    background: linear-gradient(
+        180deg,
+        rgba(11, 29, 48, 0.10) 0%,
+        rgba(11, 29, 48, 0.45) 45%,
+        rgba(11, 29, 48, 0.95) 100%
+    );
+
+    transition: background 0.4s ease;
+}
+
+/* =====================================
+   CATEGORY HOVER
+===================================== */
+
+.category-card:hover {
+    transform: translateY(-5px);
+}
+
+.category-card:hover .category-image {
+    transform: scale(1.08);
+}
+
+.category-card:hover .category-overlay {
+    background: linear-gradient(
+        180deg,
+        rgba(11, 29, 48, 0.20) 0%,
+        rgba(11, 29, 48, 0.60) 45%,
+        rgba(11, 29, 48, 0.98) 100%
+    );
+}
+
+/* =====================================
+   CATEGORY CONTENT
+===================================== */
+
+.category-content {
+    width: 100%;
+
+    padding: 40px;
+
+    color: #FFFFFF;
+
+    position: relative;
+    z-index: 1;
+}
+
+/* =====================================
+   CATEGORY LABEL
+===================================== */
+
+.category-content > span {
+    display: inline-block;
+
+    margin-bottom: 18px;
+
+    color: var(--accent-color);
+
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+/* =====================================
+   CATEGORY TITLE
+===================================== */
+
+.category-content h3 {
+    margin-bottom: 15px;
+
+    font-family: var(--heading-font);
+    font-size: clamp(28px, 3vw, 38px);
+    font-weight: 800;
+    line-height: 1.2;
+
+    color: #FFFFFF;
+}
+
+/* =====================================
+   CATEGORY DESCRIPTION
+===================================== */
+
+.category-content p {
+    margin-bottom: 25px;
+
+    color: rgba(255, 255, 255, 0.82);
+
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* =====================================
+   CATEGORY LINK
+===================================== */
+
+.category-content strong {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+
+    color: var(--accent-color);
+
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.category-content strong span {
+    display: inline-block;
+
+    font-size: 19px;
+
+    transition: transform 0.3s ease;
+}
+
+.category-card:hover .category-content strong span {
+    transform: translateX(7px);
+}
+
+/* =====================================
+   TABLET RESPONSIVE
+===================================== */
+
+@media (max-width: 992px) {
+
+    .category-grid {
+        gap: 22px;
+    }
+
+    .category-card {
+        min-height: 390px;
+    }
+
+    .category-content {
+        padding: 30px;
+    }
+
+    .category-content h3 {
+        font-size: 30px;
+    }
+}
+
+/* =====================================
+   MOBILE RESPONSIVE
+===================================== */
+
+@media (max-width: 768px) {
+
+    .category-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .category-card {
+        min-height: 380px;
+    }
+
+    .category-content {
+        padding: 35px;
+    }
+
+    .category-content h3 {
+        font-size: 34px;
+    }
+}
+
+/* =====================================
+   SMALL MOBILE
+===================================== */
+
+@media (max-width: 480px) {
+
+    .category-card {
+        min-height: 340px;
+    }
+
+    .category-content {
+        padding: 25px;
+    }
+
+    .category-content > span {
+        font-size: 9px;
+    }
+
+    .category-content h3 {
+        font-size: 29px;
+    }
+
+    .category-content p {
+        font-size: 12px;
+    }
+
+    .category-content strong {
+        font-size: 9px;
+    }
+}

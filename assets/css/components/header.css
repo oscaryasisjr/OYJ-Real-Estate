@@ -1,0 +1,450 @@
+
+/* =====================================
+   OYJ REAL ESTATE - HEADER & NAVIGATION
+   BASED ON OYJ KUSINA
+===================================== */
+
+
+/* =====================================
+   HEADER
+===================================== */
+
+.header {
+    width: 100%;
+    position: sticky;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+
+    background: var(--primary-color);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.10);
+}
+
+
+/* =====================================
+   NAVBAR
+===================================== */
+
+.navbar {
+    min-height: 82px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 35px;
+    position: relative;
+}
+
+
+/* =====================================
+   LOGO
+===================================== */
+
+.logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+
+    flex-shrink: 0;
+
+    color: #FFFFFF;
+    font-family: var(--heading-font);
+    white-space: nowrap;
+}
+
+.logo-icon {
+    width: 44px;
+    height: 44px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: var(--accent-color);
+    color: var(--primary-color);
+
+    font-size: 16px;
+    font-weight: 800;
+
+    transition: all 0.3s ease;
+}
+
+.logo:hover .logo-icon {
+    background: #FFFFFF;
+    transform: translateY(-2px);
+}
+
+.logo-text {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.2;
+}
+
+.logo-text strong {
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.logo-text small {
+    margin-top: 5px;
+
+    color: var(--accent-color);
+
+    font-size: 9px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+}
+
+
+/* =====================================
+   NAVIGATION MENU
+===================================== */
+
+.nav-menu {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.nav-menu li {
+    list-style: none;
+}
+
+.nav-link {
+    position: relative;
+    display: inline-block;
+
+    padding: 10px 0;
+
+    color: rgba(255, 255, 255, 0.85);
+
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+
+    transition: color 0.3s ease;
+}
+
+
+/* UNDERLINE ANIMATION */
+
+.nav-link:not(.nav-contact)::after {
+    content: "";
+
+    position: absolute;
+    left: 0;
+    bottom: 2px;
+
+    width: 0;
+    height: 2px;
+
+    background: var(--accent-color);
+
+    transition: width 0.3s ease;
+}
+
+.nav-link:not(.nav-contact):hover,
+.nav-link:not(.nav-contact).active {
+    color: var(--accent-color);
+}
+
+.nav-link:not(.nav-contact):hover::after,
+.nav-link:not(.nav-contact).active::after {
+    width: 100%;
+}
+
+
+/* =====================================
+   CONTACT BUTTON
+===================================== */
+
+.nav-contact {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 44px;
+    padding: 11px 22px;
+
+    background: var(--accent-color);
+    color: var(--primary-color);
+
+    transition: all 0.3s ease;
+}
+
+.nav-contact:hover {
+    background: #FFFFFF;
+    color: var(--primary-color);
+    transform: translateY(-2px);
+}
+
+
+/* =====================================
+   HAMBURGER BUTTON
+===================================== */
+
+.navbar-toggle {
+    width: 30px;
+    height: 24px;
+
+    display: none;
+    position: relative;
+
+    padding: 0;
+    margin: 0 0 0 auto;
+
+    background: transparent;
+    border: none;
+
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.navbar-toggle span {
+    position: absolute;
+    left: 0;
+
+    width: 30px;
+    height: 3px;
+
+    display: block;
+
+    border-radius: 10px;
+    background: var(--accent-color);
+
+    transition:
+        top 0.3s ease,
+        transform 0.3s ease,
+        opacity 0.2s ease;
+}
+
+
+/* THREE SEPARATE LINES */
+
+.navbar-toggle span:nth-child(1) {
+    top: 0;
+}
+
+.navbar-toggle span:nth-child(2) {
+    top: 10.5px;
+}
+
+.navbar-toggle span:nth-child(3) {
+    top: 21px;
+}
+
+
+/* =====================================
+   HAMBURGER TO X
+===================================== */
+
+.navbar-toggle.active span:nth-child(1) {
+    top: 10.5px;
+    transform: rotate(45deg);
+}
+
+.navbar-toggle.active span:nth-child(2) {
+    opacity: 0;
+}
+
+.navbar-toggle.active span:nth-child(3) {
+    top: 10.5px;
+    transform: rotate(-45deg);
+}
+
+
+/* =====================================
+   TABLET & MOBILE NAVIGATION
+===================================== */
+
+@media (max-width: 900px) {
+
+    .navbar {
+        min-height: 75px;
+        padding-top: 0;
+        padding-bottom: 0;
+
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+
+        gap: 20px;
+    }
+
+    .logo {
+        display: inline-flex;
+        align-items: center;
+    }
+
+    .navbar-toggle {
+        display: block;
+        margin-left: auto;
+        align-self: center;
+    }
+
+    .nav-menu {
+        position: absolute;
+        top: 100%;
+        left: 0;
+
+        width: 100%;
+        height: auto;
+
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 0;
+
+        padding: 10px 24px 18px;
+
+        background: var(--primary-color);
+        border-top: 1px solid rgba(255, 183, 3, 0.2);
+
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+
+        transform: translateY(-10px);
+        transition: all 0.3s ease;
+    }
+
+    /* DROPDOWN ACTIVE */
+
+    .nav-menu.active {
+        opacity: 1;
+        visibility: visible;
+        pointer-events: auto;
+
+        transform: translateY(0);
+    }
+
+    /* MENU ITEMS */
+
+    .nav-menu li {
+        width: 100%;
+        text-align: center;
+    }
+
+    .nav-link {
+        display: inline-block;
+        padding: 10px;
+    }
+
+    /* MOBILE CONTACT BUTTON */
+
+    .nav-contact {
+        margin: 8px 0 5px;
+
+        min-width: 150px;
+        padding: 12px 22px;
+    }
+}
+
+
+/* =====================================
+   SMALL MOBILE
+   420PX AND BELOW
+===================================== */
+
+@media (max-width: 420px) {
+
+    .navbar {
+        min-height: 65px;
+        gap: 12px;
+    }
+
+    .logo {
+        gap: 9px;
+    }
+
+    .logo-icon {
+        width: 36px;
+        height: 36px;
+        font-size: 13px;
+    }
+
+    .logo-text strong {
+        font-size: 13px;
+    }
+
+    .logo-text small {
+        font-size: 7px;
+        letter-spacing: 1.2px;
+    }
+}
+
+
+/* =====================================
+   EXTRA SMALL MOBILE
+   320PX AND BELOW
+===================================== */
+
+@media (max-width: 320px) {
+
+    /* COMPACT HEADER */
+
+    .navbar {
+        min-height: 48px;
+        gap: 6px;
+    }
+
+    /* SMALLER LOGO */
+
+    .logo {
+        gap: 4px;
+    }
+
+    .logo-icon {
+        width: 25px;
+        height: 25px;
+        font-size: 9px;
+    }
+
+    .logo-text {
+        line-height: 1.05;
+    }
+
+    .logo-text strong {
+        font-size: 9px;
+        letter-spacing: 0;
+    }
+
+    .logo-text small {
+        margin-top: 2px;
+        font-size: 5.5px;
+        letter-spacing: 0.4px;
+    }
+
+    /* SMALLER HAMBURGER */
+
+    .navbar-toggle {
+        width: 22px;
+        height: 18px;
+    }
+
+    .navbar-toggle span {
+        width: 22px;
+        height: 2.5px;
+    }
+
+    .navbar-toggle span:nth-child(1) {
+        top: 0;
+    }
+
+    .navbar-toggle span:nth-child(2) {
+        top: 7.75px;
+    }
+
+    .navbar-toggle span:nth-child(3) {
+        top: 15.5px;
+    }
+
+    /* HAMBURGER TO X */
+
+    .navbar-toggle.active span:nth-child(1),
+    .navbar-toggle.active span:nth-child(3) {
+        top: 7.75px;
+    }
+}

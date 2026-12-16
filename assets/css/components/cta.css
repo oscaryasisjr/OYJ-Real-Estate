@@ -1,0 +1,172 @@
+
+/* =====================================
+   OYJ REAL ESTATE - CALL TO ACTION
+   PREMIUM NAVY & GOLD THEME
+===================================== */
+
+/* CTA SECTION */
+.cta {
+    position: relative;
+    overflow: hidden;
+
+    padding: 100px 0;
+
+    background: var(--primary-color);
+    text-align: center;
+}
+
+/* DECORATIVE BACKGROUND */
+.cta::before,
+.cta::after {
+    content: "";
+
+    position: absolute;
+
+    width: 280px;
+    height: 280px;
+
+    border: 1px solid rgba(214, 173, 96, 0.15);
+    border-radius: 50%;
+
+    pointer-events: none;
+}
+
+.cta::before {
+    top: -150px;
+    left: -100px;
+}
+
+.cta::after {
+    right: -100px;
+    bottom: -160px;
+}
+
+/* CTA CONTENT */
+.cta-content {
+    position: relative;
+    z-index: 1;
+
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+/* CTA LABEL */
+.cta .section-label {
+    display: inline-block;
+
+    margin-bottom: 20px;
+
+    color: var(--accent-color);
+
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+}
+
+/* CTA HEADING */
+.cta h2 {
+    margin-bottom: 22px;
+
+    color: #FFFFFF;
+
+    font-family: var(--heading-font);
+    font-size: clamp(30px, 4vw, 48px);
+    font-weight: 700;
+    line-height: 1.25;
+}
+
+/* CTA DESCRIPTION */
+.cta p {
+    max-width: 600px;
+    margin: 0 auto 35px;
+
+    color: rgba(255, 255, 255, 0.75);
+
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+/* CTA BUTTON */
+.cta .btn-primary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 15px 32px;
+
+    background: var(--accent-color);
+    color: var(--primary-color);
+
+    border: 1px solid var(--accent-color);
+    border-radius: 4px;
+
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1px;
+
+    transition: all 0.35s ease;
+}
+
+.cta .btn-primary:hover {
+    background: transparent;
+    color: var(--accent-color);
+
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+/* TABLET */
+@media (max-width: 992px) {
+    .cta {
+        padding: 85px 0;
+    }
+
+    .cta-content {
+        max-width: 750px;
+    }
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+    .cta {
+        padding: 75px 0;
+    }
+
+    .cta h2 {
+        font-size: 34px;
+    }
+
+    .cta p {
+        font-size: 13px;
+    }
+}
+
+/* SMALL MOBILE */
+@media (max-width: 480px) {
+    .cta {
+        padding: 65px 0;
+    }
+
+    .cta .section-label {
+        font-size: 9px;
+        letter-spacing: 2px;
+    }
+
+    .cta h2 {
+        font-size: 27px;
+    }
+
+    .cta p {
+        font-size: 12px;
+        margin-bottom: 28px;
+    }
+
+    .cta .btn-primary {
+        padding: 13px 25px;
+        font-size: 11px;
+    }
+}

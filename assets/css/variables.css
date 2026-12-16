@@ -1,0 +1,10 @@
+
+:root {
+    --primary-color: #142B45;       /* 30% - Navy */
+    --accent-color: #D6AD60;        /* 10% - Gold */
+    --background-color: #F6F7F9;   /* 60% - Light background */
+    --text-color: #172331;
+
+    --heading-font: 'Poppins', sans-serif;
+    --body-font: 'Inter', sans-serif;
+}

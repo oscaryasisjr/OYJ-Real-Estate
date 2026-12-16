@@ -1,0 +1,140 @@
+
+/* =====================================
+   OYJ REAL ESTATE - WHY CHOOSE US
+   PREMIUM NAVY & GOLD THEME
+===================================== */
+
+/* WHY US SECTION */
+.why-us {
+    background: var(--primary-color);
+    position: relative;
+    overflow: hidden;
+}
+
+/* SECTION HEADING */
+.why-us .section-heading .section-label {
+    color: var(--accent-color);
+}
+
+.why-us .section-heading h2 {
+    color: var(--background-color);
+}
+
+.why-us .section-heading p {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+/* BENEFITS GRID */
+.benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+/* BENEFIT CARD */
+.benefit-card {
+    position: relative;
+    padding: 35px 28px;
+    min-height: 250px;
+
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(214, 173, 96, 0.2);
+    border-radius: 5px;
+
+    transition: all 0.35s ease;
+}
+
+.benefit-card:hover {
+    transform: translateY(-8px);
+    background: rgba(255, 255, 255, 0.09);
+    border-color: var(--accent-color);
+}
+
+/* BENEFIT NUMBER */
+.benefit-number {
+    display: inline-block;
+    margin-bottom: 25px;
+
+    color: var(--accent-color);
+    font-family: var(--heading-font);
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 1;
+}
+
+/* BENEFIT TITLE */
+.benefit-card h3 {
+    margin-bottom: 14px;
+
+    color: #FFFFFF;
+    font-family: var(--heading-font);
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+/* BENEFIT DESCRIPTION */
+.benefit-card p {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+/* TABLET */
+@media (max-width: 992px) {
+    .benefits-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+    .benefit-card {
+        min-height: 230px;
+        padding: 30px 25px;
+    }
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+    .benefits-grid {
+        gap: 15px;
+    }
+
+    .benefit-card {
+        min-height: 220px;
+        padding: 25px 20px;
+    }
+
+    .benefit-number {
+        font-size: 28px;
+        margin-bottom: 20px;
+    }
+
+    .benefit-card h3 {
+        font-size: 16px;
+    }
+
+    .benefit-card p {
+        font-size: 12px;
+    }
+}
+
+/* SMALL MOBILE */
+@media (max-width: 480px) {
+    .benefits-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .benefit-card {
+        min-height: auto;
+        padding: 25px;
+    }
+
+    .benefit-number {
+        margin-bottom: 15px;
+    }
+}
